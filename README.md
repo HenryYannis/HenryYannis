@@ -28,8 +28,8 @@
 ### 📰 小宝科技站 · 最新文章
 
 <!-- BLOG-POST-LIST:START -->
+- [【Vibe Coding】别急着把 AI 写的 App 上架商店：做好市场调研解决真需求，附提示词](https://xbkjz.cn/posts/2026/12-03-vibe-coding-app-homogenization/)
 - [Thonny 教程：Python 编辑器配置、装包与高版本无法安装 Pygame 避坑](https://xbkjz.cn/posts/2026/12-02-thonny-python-ide-guide/)
 - [国产 P2P 文件同步神器微力同步：一文教你搞定多设备文件同步与权限设置](https://xbkjz.cn/posts/2026/11-25-verysync-tutorial/)
 - [【Vibe Coding】长期开发为什么越写越乱？维护 3 个网站的 6 条规矩](https://xbkjz.cn/posts/2026/11-21-ai-long-term-project-rules/)
-- [【Agent 指南】Magpie AI 网关深度教学：反向代理、插件扩展、路由组分配与跨端调用](https://xbkjz.cn/posts/2026/11-21-magpie-tutorial/)
-- [一口气注销了 7 个大模型 API 账号，才看清按量付费的坑](https://xbkjz.cn/posts/2026/11-21-llm-api-account-cleanup/)<!-- BLOG-POST-LIST:END -->
+- [【Agent 指南】Magpie AI 网关深度教学：反向代理、插件扩展、路由组分配与跨端调用](https://xbkjz.cn/posts/2026/11-21-magpie-tutorial/)<!-- BLOG-POST-LIST:END -->
