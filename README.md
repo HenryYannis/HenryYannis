@@ -22,7 +22,7 @@
 | [opencode-telegram-remote](https://github.com/HenryYannis/opencode-telegram-remote) | OpenCode V2 插件：用手机 Telegram 遥控电脑上的 OpenCode，桌面回复实时推送，可切换模型和会话 |
 | [StarSync-LAN](https://github.com/HenryYannis/StarSync-LAN) | 轻量级局域网多中心星型文件同步工具（基于 Syncthing），告别 Wi-Fi 广播风暴，Win7/10/11 绿色免配置 |
 | [xiaobao-tools](https://github.com/HenryYannis/xiaobao-tools) | 开箱即用的 Python 脚本与 Windows 配置工具：机房管理、局域网共享与 AI 对话、办公小工具 |
-| [lunar-vegetarian-calendar](https://github.com/HenryYannis/lunar-vegetarian-calendar) | 农历初一、十五吃素订阅日历，支持 Apple / Google / Outlook，自动更新 |
+| [lunar-vegetarian-calendar](https://github.com/HenryYannis/lunar-vegetarian-calendar) | 农历初一、十五传统提醒日历：敬香祈福、礼佛、放生与斋戒通用，支持 Apple / Google / Outlook，自动更新 |
 | [xiaobao-pygame](https://github.com/HenryYannis/xiaobao-pygame) | 面向初学者和少儿编程老师的 Pygame 游戏课程，18 个游戏、70 节渐进课 |
 
 ### 📰 小宝科技站 · 最新文章
