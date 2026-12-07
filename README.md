@@ -20,9 +20,9 @@
 | [FlarePanel](https://github.com/HenryYannis/FlarePanel) | Cloudflare Pages 多站点管理后台：评论、浏览量、会员、R2 文件、可选 AI 网关，配套开源评论 Worker |
 | [FlareRouter](https://github.com/HenryYannis/FlareRouter) | 部署在单个 Cloudflare Worker 上的个人 AI 网关：OpenAI / Anthropic 双接口，多家服务商一个地址，失败自动切换 |
 | [opencode-telegram-remote](https://github.com/HenryYannis/opencode-telegram-remote) | OpenCode V2 插件：用手机 Telegram 遥控电脑上的 OpenCode，桌面回复实时推送，可切换模型和会话 |
+| [StarSync-LAN](https://github.com/HenryYannis/StarSync-LAN) | 轻量级局域网多中心星型文件同步工具（基于 Syncthing），告别 Wi-Fi 广播风暴，Win7/10/11 绿色免配置 |
 | [xiaobao-tools](https://github.com/HenryYannis/xiaobao-tools) | 开箱即用的 Python 脚本与 Windows 配置工具：机房管理、局域网共享与 AI 对话、办公小工具 |
 | [lunar-vegetarian-calendar](https://github.com/HenryYannis/lunar-vegetarian-calendar) | 农历初一、十五吃素订阅日历，支持 Apple / Google / Outlook，自动更新 |
-| [lighthouse-performance-skills](https://github.com/HenryYannis/lighthouse-performance-skills) | 给 AI 编程助手用的网页性能 Skill，自动审计并优化 Lighthouse 跑分 |
 | [xiaobao-pygame](https://github.com/HenryYannis/xiaobao-pygame) | 面向初学者和少儿编程老师的 Pygame 游戏课程，18 个游戏、70 节渐进课 |
 
 ### 📰 小宝科技站 · 最新文章
