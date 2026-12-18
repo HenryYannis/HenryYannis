@@ -28,8 +28,8 @@
 ### 📰 小宝科技站 · 最新文章
 
 <!-- BLOG-POST-LIST:START -->
+- [机房管理助手：白名单上网、禁用浏览器小游戏、自动定时关机全都有](https://xbkjz.cn/posts/2026/12-18-browser-whitelist-tool/)
 - [【Cloudflare 建站】Jev 适合做评论审核却收费？改用免费的 Clef-flash 实战](https://xbkjz.cn/posts/2026/12-15-cloudflare-clef-flash-comment-moderation/)
 - [StarSync-LAN 教程：局域网多台电脑自动同步文件（免安装、支持 Win7）](https://xbkjz.cn/posts/2026/12-07-starsync-lan-tutorial/)
 - [【Vibe Coding】我用 Go + Syncthing 做了个局域网文件共享工具 StarSync-LAN](https://xbkjz.cn/posts/2026/12-07-starsync-lan-guide/)
-- [【Vibe Coding】别急着把 AI 写的 App 上架商店：做好市场调研解决真需求，附提示词](https://xbkjz.cn/posts/2026/12-03-vibe-coding-app-homogenization/)
-- [Thonny 教程：Python 编辑器配置、装包与高版本无法安装 Pygame 避坑](https://xbkjz.cn/posts/2026/12-02-thonny-python-ide-guide/)<!-- BLOG-POST-LIST:END -->
+- [【Vibe Coding】别急着把 AI 写的 App 上架商店：做好市场调研解决真需求，附提示词](https://xbkjz.cn/posts/2026/12-03-vibe-coding-app-homogenization/)<!-- BLOG-POST-LIST:END -->
