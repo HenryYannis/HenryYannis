@@ -30,6 +30,6 @@
 <!-- BLOG-POST-LIST:START -->
 - [自建 AI 中转站接入支付宝付款教程：New-API 官方直连桥接、计价与发信避坑](https://xbkjz.cn/posts/2026/12-23-new-api-alipay-resend-setup/)
 - [机房管理助手：白名单上网、禁用浏览器小游戏、自动定时关机全都有](https://xbkjz.cn/posts/2026/12-18-browser-whitelist-tool/)
-- [【Cloudflare 建站】Jev 适合做评论审核却收费？改用免费的 Clef-flash 实战](https://xbkjz.cn/posts/2026/12-15-cloudflare-clef-flash-comment-moderation/)
+- [Cloudflare 评论审核改用免费 Clef-flash 实战：替代收费 Jev](https://xbkjz.cn/posts/2026/12-15-cloudflare-clef-flash-comment-moderation/)
 - [StarSync-LAN 教程：局域网多台电脑自动同步文件（免安装、支持 Win7）](https://xbkjz.cn/posts/2026/12-07-starsync-lan-tutorial/)
-- [【Vibe Coding】我用 Go + Syncthing 做了个局域网文件共享工具 StarSync-LAN](https://xbkjz.cn/posts/2026/12-07-starsync-lan-guide/)<!-- BLOG-POST-LIST:END -->
+- [StarSync-LAN 局域网文件共享工具：Go + Syncthing 开源实战](https://xbkjz.cn/posts/2026/12-07-starsync-lan-guide/)<!-- BLOG-POST-LIST:END -->
