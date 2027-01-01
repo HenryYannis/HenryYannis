@@ -27,7 +27,7 @@ jobs:
           sleep 2
           curl -fsS http://127.0.0.1:8765/tech.xml > /dev/null
       - name: Pull in xbkjz.cn posts
-        uses: gautamkrishnar/blog-post-workflow@f177491c77670f150ab4e9b9890254d8eba4164b # v1
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1
         with:
           feed_list: "http://127.0.0.1:8765/tech.xml"
           max_post_count: 5
